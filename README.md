@@ -4,7 +4,7 @@
 	
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=itsmesuraj20)
 
-Not losing a single , from today .
+Not losing a single , from today
 </div>
 
 <!--
