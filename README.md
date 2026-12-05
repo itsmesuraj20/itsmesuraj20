@@ -21,7 +21,6 @@ Not losing a single , from today
  Strengths: clean code, scalable architecture, deployment automation  
  <!-- Learning AI/ML with LangChain , PyNum , and more on -->
 <!-- Deploying and maintaining production apps  -->
-
 </div>
 
 
